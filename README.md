@@ -103,3 +103,6 @@ The directory should contain the original spectral .txt files required by the ex
 Dataset acquisition
 
 Obtain the original spectral dataset from the project team or the authorized dataset source. Follow the applicable access and redistribution conditions.
+
+dataset link:-
+https://drive.google.com/file/d/1eApAjG4LYQ2t072P-H4yxF1pGR_fsd0J/view?usp=sharing
