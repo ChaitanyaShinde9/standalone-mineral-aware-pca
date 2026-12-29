@@ -62,4 +62,4 @@ dist/
 *.egg-info/
 
 # Spectral reference dataset (not uploaded to GitHub)
-data/reference_spectra/
+data/
