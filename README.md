@@ -106,3 +106,8 @@ Obtain the original spectral dataset from the project team or the authorized dat
 
 dataset link:-
 https://drive.google.com/file/d/1eApAjG4LYQ2t072P-H4yxF1pGR_fsd0J/view?usp=sharing
+
+
+Commands to run camparision:-
+python compare_pca_classifiers.py --metadata "data\lithium_spectra\Database\Spectra_list_complete_fixed.xlsx" --components 10 --region full
+python compare_pca_classifiers.py --metadata "data\lithium_spectra\Database\Spectra_list_complete_fixed.xlsx" --components 10 --region swir
